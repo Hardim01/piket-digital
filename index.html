@@ -20,7 +20,7 @@
 
 <div class="loading-overlay" id="loader">
     <div class="spinner-border text-primary" role="status"></div>
-    <span class="ms-2">Memproses data...</span>
+    <span class="ms-2">Menyimpan ke Google Sheets...</span>
 </div>
 
 <div class="wrapper container py-4">
@@ -38,23 +38,23 @@
     </div>
 
     <div id="main-menu" class="row g-3">
-        <div class="col-6 col-md-3">
-            <div class="card card-menu p-4 text-center bg-danger text-white" onclick="showForm('kesiangan')">
+        <div class="col-6 col-md-3" onclick="showForm('kesiangan')">
+            <div class="card card-menu p-4 text-center bg-danger text-white">
                 <h1 class="mb-2">🕙</h1><h6>Kesiangan</h6>
             </div>
         </div>
-        <div class="col-6 col-md-3">
-            <div class="card card-menu p-4 text-center bg-warning text-dark" onclick="showForm('izin_keluar')">
+        <div class="col-6 col-md-3" onclick="showForm('izin_keluar')">
+            <div class="card card-menu p-4 text-center bg-warning text-dark">
                 <h1 class="mb-2">🚶</h1><h6>Izin Keluar</h6>
             </div>
         </div>
-        <div class="col-6 col-md-3">
-            <div class="card card-menu p-4 text-center bg-success text-white" onclick="showForm('tamu')">
+        <div class="col-6 col-md-3" onclick="showForm('tamu')">
+            <div class="card card-menu p-4 text-center bg-success text-white">
                 <h1 class="mb-2">👤</h1><h6>Tamu</h6>
             </div>
         </div>
-        <div class="col-6 col-md-3">
-            <div class="card card-menu p-4 text-center bg-info text-white" onclick="showForm('surat_masuk')">
+        <div class="col-6 col-md-3" onclick="showForm('surat_masuk')">
+            <div class="card card-menu p-4 text-center bg-info text-white">
                 <h1 class="mb-2">📩</h1><h6>Surat Masuk</h6>
             </div>
         </div>
@@ -63,41 +63,41 @@
     <div id="form-container" class="mt-4">
         <div id="form-kesiangan" class="form-section card p-4 shadow-sm">
             <h4 class="mb-3 text-danger">Data Siswa Kesiangan</h4>
-            <div class="mb-3"><label class="small fw-bold">Nama Siswa</label><input type="text" id="k_nama" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Kelas</label><input type="text" id="k_kelas" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Alasan</label><textarea id="k_alasan" class="form-control" rows="2"></textarea></div>
-            <div class="mb-3"><label class="small fw-bold">Tindakan</label><input type="text" id="k_tindakan" class="form-control"></div>
-            <button class="btn btn-danger w-100 py-2" onclick="submitData('kesiangan')">Simpan Data</button>
+            <div class="mb-3"><label>Nama Siswa</label><input type="text" id="k_nama" class="form-control"></div>
+            <div class="mb-3"><label>Kelas</label><input type="text" id="k_kelas" class="form-control"></div>
+            <div class="mb-3"><label>Alasan</label><input type="text" id="k_alasan" class="form-control"></div>
+            <div class="mb-3"><label>Tindakan</label><input type="text" id="k_tindakan" class="form-control"></div>
+            <button class="btn btn-danger w-100" onclick="submitData('kesiangan')">Simpan Data</button>
         </div>
 
         <div id="form-izin_keluar" class="form-section card p-4 shadow-sm">
             <h4 class="mb-3 text-warning">Izin Keluar Siswa</h4>
-            <div class="mb-3"><label class="small fw-bold">Nama Siswa</label><input type="text" id="i_nama" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Kelas</label><input type="text" id="i_kelas" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Keperluan</label><input type="text" id="i_keperluan" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Jam Keluar</label><input type="time" id="i_jam_keluar" class="form-control"></div>
-            <button class="btn btn-warning w-100 py-2" onclick="submitData('izin_keluar')">Simpan Izin</button>
+            <div class="mb-3"><label>Nama Siswa</label><input type="text" id="i_nama" class="form-control"></div>
+            <div class="mb-3"><label>Kelas</label><input type="text" id="i_kelas" class="form-control"></div>
+            <div class="mb-3"><label>Keperluan</label><input type="text" id="i_keperluan" class="form-control"></div>
+            <div class="mb-3"><label>Jam Keluar</label><input type="time" id="i_jam_keluar" class="form-control"></div>
+            <button class="btn btn-warning w-100" onclick="submitData('izin_keluar')">Simpan Izin</button>
         </div>
 
         <div id="form-tamu" class="form-section card p-4 shadow-sm">
             <h4 class="mb-3 text-success">Buku Tamu</h4>
-            <div class="mb-3"><label class="small fw-bold">Nama Tamu</label><input type="text" id="t_nama_tamu" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Instansi</label><input type="text" id="t_instansi" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Tujuan</label><input type="text" id="t_tujuan" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Keperluan</label><textarea id="t_keperluan" class="form-control" rows="2"></textarea></div>
-            <button class="btn btn-success w-100 py-2" onclick="submitData('tamu')">Simpan Tamu</button>
+            <div class="mb-3"><label>Nama Tamu</label><input type="text" id="t_nama_tamu" class="form-control"></div>
+            <div class="mb-3"><label>Instansi</label><input type="text" id="t_instansi" class="form-control"></div>
+            <div class="mb-3"><label>Tujuan</label><input type="text" id="t_tujuan" class="form-control"></div>
+            <div class="mb-3"><label>Keperluan</label><input type="text" id="t_keperluan" class="form-control"></div>
+            <button class="btn btn-success w-100" onclick="submitData('tamu')">Simpan Tamu</button>
         </div>
 
         <div id="form-surat_masuk" class="form-section card p-4 shadow-sm">
             <h4 class="mb-3 text-info">Arsip Surat Masuk</h4>
-            <div class="mb-3"><label class="small fw-bold">Nomor Surat</label><input type="text" id="s_no_surat" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Asal Surat</label><input type="text" id="s_asal_surat" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Perihal</label><input type="text" id="s_perihal" class="form-control"></div>
-            <div class="mb-3"><label class="small fw-bold">Disposisi</label><input type="text" id="s_disposisi" class="form-control"></div>
-            <button class="btn btn-info w-100 py-2" onclick="submitData('surat_masuk')">Simpan Surat</button>
+            <div class="mb-3"><label>Nomor Surat</label><input type="text" id="s_no_surat" class="form-control"></div>
+            <div class="mb-3"><label>Asal Surat</label><input type="text" id="s_asal_surat" class="form-control"></div>
+            <div class="mb-3"><label>Perihal</label><input type="text" id="s_perihal" class="form-control"></div>
+            <div class="mb-3"><label>Disposisi</label><input type="text" id="s_disposisi" class="form-control"></div>
+            <button class="btn btn-info w-100" onclick="submitData('surat_masuk')">Simpan Surat</button>
         </div>
 
-        <button class="btn btn-outline-secondary w-100 mt-3 form-section" id="btn-back" onclick="goHome()">⬅ Kembali ke Menu Utama</button>
+        <button class="btn btn-outline-secondary w-100 mt-3 form-section" id="btn-back" onclick="goHome()">⬅ Kembali ke Menu</button>
     </div>
 </div>
 
@@ -111,22 +111,16 @@
                 <p class="text-primary small fw-bold mb-0">Ruas Studio</p>
             </div>
         </div>
-        <div class="mt-3">
-            <small class="text-muted">&copy; 2024 - SMK Nasional Sistem Informasi</small>
-        </div>
+        <small class="text-muted d-block mt-3">&copy; 2024 - SMK Nasional</small>
     </div>
 </footer>
 
 <script>
-    // URL Web App Google Script Anda sudah terpasang di bawah ini
-    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxVJjZik3drCAzT96BfSEjpYT03UZKJPetPJZBVN_nyMLR1DcRxo2a4Zi6tQAUavAdT/exec";
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxPtFHvMV6134sZlo1RhTE4yoskl--T1WwpzeY-CO3HGWBfj9apk96fQ1Elnu3KsJf0/exec";
 
     function showForm(id) {
         const petugas = document.getElementById('nama_petugas_piket').value;
-        if (!petugas) {
-            alert("Silakan isi Nama Petugas Piket terlebih dahulu!");
-            return;
-        }
+        if (!petugas) { alert("Silakan isi Nama Petugas Piket!"); return; }
         document.getElementById('main-menu').classList.add('d-none');
         document.getElementById('petugas-area').classList.add('d-none');
         document.getElementById('form-' + id).style.display = 'block';
@@ -137,7 +131,7 @@
         document.getElementById('main-menu').classList.remove('d-none');
         document.getElementById('petugas-area').classList.remove('d-none');
         document.querySelectorAll('.form-section').forEach(f => f.style.display = 'none');
-        document.querySelectorAll('#form-container input, #form-container textarea').forEach(i => i.value = '');
+        document.querySelectorAll('input').forEach(i => { if(i.id !== 'nama_petugas_piket') i.value = ''; });
     }
 
     async function submitData(target) {
@@ -146,7 +140,6 @@
         loader.style.display = 'flex';
 
         let data = { petugas: petugas };
-
         if(target === 'kesiangan') {
             data.nama = document.getElementById('k_nama').value;
             data.kelas = document.getElementById('k_kelas').value;
@@ -170,18 +163,15 @@
         }
 
         try {
-            // Menggunakan mode no-cors untuk menghindari masalah blokir browser
             await fetch(SCRIPT_URL + "?target=" + target, {
                 method: "POST",
                 mode: "no-cors",
-                headers: { "Content-Type": "application/json" },
                 body: JSON.stringify(data)
             });
-            alert("✅ Berhasil! Data telah dikirim ke sistem.");
+            alert("✅ Berhasil! Data terkirim ke Google Sheets.");
             goHome();
         } catch (error) {
-            console.error("Error:", error);
-            alert("❌ Terjadi kesalahan saat mengirim data. Pastikan koneksi stabil.");
+            alert("❌ Gagal mengirim data.");
         } finally {
             loader.style.display = 'none';
         }
